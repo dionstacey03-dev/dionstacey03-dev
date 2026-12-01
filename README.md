@@ -392,6 +392,4 @@ A selection of projects across AI, productivity, computer vision, and full-stack
 
 </div>
 
-[![dionstacey03-dev's GitHub stats](https://gitshine.com/card/dionstacey03-dev)](https://gitshine.com/stats/dionstacey03-dev)
-
 [![dionstacey03-dev's GitHub stats](https://gitshine.com/card/dionstacey03-dev?theme=catppuccin)](https://gitshine.com/stats/dionstacey03-dev)
