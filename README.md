@@ -13,8 +13,60 @@
   <a href="https://github.com/dionstacey03-dev"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=dionstacey03-dev&style=flat-square&color=0891b2&label=PROFILE+VIEWS" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=dionstacey03-dev&style=flat-square&color=8B5CF6&label=PROFILE+VIEWS" alt="Profile views" />
 
+</div>
+
+---
+
+<!-- ===================== FUTURE BUILDS ===================== -->
+<div align="center">
+
+## ◈ TRANSMISSION // CURRENT BUILD LAB
+
+<sub>EXPERIMENTING WITH AI · ENGINEERING USEFUL PRODUCTS · SHIPPING ITERATIONS</sub>
+
+</div>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌌 SKYVANTA</h3>
+      <strong>Weather Intelligence</strong>
+      <p>Weather intelligence experience focused on forecasts, useful insights, and clear decision support.</p>
+      <a href="https://github.com/dionstacey03-dev/SKYVANTA-Weather-Intelligence">Explore repository ↗</a>
+      <br/><sub>React · FastAPI · Weather data · Vercel</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🏋️ GYMFLOW</h3>
+      <strong>Gym Management SaaS</strong>
+      <p>Multi-role gym management workspace for members, memberships, attendance, payments, and operations.</p>
+      <a href="https://github.com/dionstacey03-dev/GYMFLOW">Explore repository ↗</a>
+      <br/><sub>React · Firebase · Firestore</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎓 SMARTROLL AI</h3>
+      <strong>Smart School Attendance</strong>
+      <p>Attendance management concept with role-based dashboards, analytics, and AI-assisted insights.</p>
+      <a href="https://github.com/dionstacey03-dev/SMARTROLL-AI">Explore repository ↗</a>
+      <br/><sub>React · TypeScript · PostgreSQL · Gemini</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚡ LUMEN</h3>
+      <strong>Energy Intelligence</strong>
+      <p>Energy intelligence project exploring clearer monitoring, insights, and a modern user experience.</p>
+      <a href="https://github.com/dionstacey03-dev/LUMEN-Energy-Intelligence">Explore repository ↗</a>
+      <br/><sub>React · TypeScript · Data visualisation</sub>
+    </td>
+  </tr>
+</table>
+
+<div align="center">
+  <a href="https://github.com/dionstacey03-dev?tab=repositories">
+    <img src="https://img.shields.io/badge/EXPLORE_ALL_BUILDS-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Explore all builds" />
+  </a>
 </div>
 
 ---
