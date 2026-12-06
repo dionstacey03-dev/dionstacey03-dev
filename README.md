@@ -4,7 +4,7 @@
 <img src="./assets/profile-banner.svg" width="100%" alt="Dion Stacey Sellar — Software Engineering, Full-Stack and AI" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=700&lines=Building+useful+software%2C+one+idea+at+a+time.;Exploring+AI%2C+full-stack+systems+%26+developer+tools.;Turning+curiosity+into+working+products." alt="Typing introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=700&lines=Building+useful+software%2C+one+idea+at+a+time.;Exploring+AI%2C+full-stack+systems+%26+developer+tools.;Turning+curiosity+into+working+products." alt="Typing introduction" />
 </a>
 
 <p>
@@ -20,22 +20,37 @@
 ---
 
 <!-- ===================== ABOUT ME ===================== -->
-<h2 align="center">👋 Hello, I'm Dion</h2>
-
 <div align="center">
 
-<strong>SOFTWARE ENGINEERING UNDERGRADUATE · FULL-STACK DEVELOPER · AI ENTHUSIAST</strong>
+<h1>👋 Hello, I'm <span style="color:#A78BFA">Dion</span></h1>
 
-<br/><br/>
+<h3>DION STACEY SELLAR</h3>
 
 <p>
-  <strong>Hey, I'm Dion Stacey Sellar.</strong><br/>
+  <img src="https://img.shields.io/badge/SOFTWARE%20ENGINEERING-UNDERGRADUATE-7C3AED?style=for-the-badge&labelColor=111827" alt="Software Engineering Undergraduate" />
+  <img src="https://img.shields.io/badge/FULL--STACK-DEVELOPER-8B5CF6?style=for-the-badge&labelColor=111827" alt="Full-Stack Developer" />
+  <img src="https://img.shields.io/badge/AI-ENTHUSIAST-A78BFA?style=for-the-badge&labelColor=111827" alt="AI Enthusiast" />
+</p>
+
+<p>
   I'm studying Software Engineering at <strong>NSBM Green University</strong>,<br/>
   following a <strong>BSc (Hons) Software Engineering degree from the University of Plymouth.</strong>
 </p>
 
 <p>
-  <em>I enjoy turning ambitious ideas into useful, thoughtfully engineered software.</em>
+  <em>Turning ambitious ideas into useful, thoughtfully engineered software.</em>
+</p>
+
+<p>
+  <a href="https://github.com/dionstacey03-dev">
+    <img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/dion-stacey-sellar-1066a7339/">
+    <img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://dion-portfolio-sigma.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
 </p>
 
 </div>
