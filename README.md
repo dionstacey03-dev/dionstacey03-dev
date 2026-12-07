@@ -1,7 +1,7 @@
 <!-- ===================== PROFILE HEADER ===================== -->
 <div align="center">
 
-<img src="./assets/profile-banner.svg" width="100%" alt="Dion Stacey Sellar — Software Engineering, Full-Stack and AI" />
+<img src="https://raw.githubusercontent.com/dionstacey03-dev/dionstacey03-dev/main/assets/profile-banner.svg" width="100%" alt="Dion Stacey Sellar — Software Engineering, Full-Stack and AI" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=700&lines=Building+useful+software%2C+one+idea+at+a+time.;Exploring+AI%2C+full-stack+systems+%26+developer+tools.;Turning+curiosity+into+working+products." alt="Typing introduction" />
@@ -367,7 +367,7 @@ A selection of projects across AI, productivity, computer vision, and full-stack
 
 <div align="center">
 
-<img src="./assets/connect-footer.svg" width="100%" alt="Let's build something meaningful — contact Dion Stacey Sellar" />
+<img src="https://raw.githubusercontent.com/dionstacey03-dev/dionstacey03-dev/main/assets/connect-footer.svg" width="100%" alt="Let's build something meaningful — contact Dion Stacey Sellar" />
 
 <br/>
 
